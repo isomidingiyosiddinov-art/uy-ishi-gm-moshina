@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080b12;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.top {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.top p {
+    color: #9ca3af;
+    letter-spacing: 4px;
+}
+
+.top span {
+    color: #facc15;
+}
+
+.top h1 {
+    font-size: 38px;
+    margin: 10px;
+}
+
+.subtitle {
+    letter-spacing: 1px !important;
+}
+
+.swiper {
+    width: 100%;
+    height: 70vh;
+    min-height: 450px;
+}
+
+.swiper-slide {
+    position: relative;
+    text-align: center;
+    background: #222;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.55;
+}
+
+.car-info {
+    position: absolute;
+    left: 8%;
+    bottom: 15%;
+    text-align: left;
+    padding: 22px 28px;
+    background: #0009;
+    border-left: 4px solid #facc15;
+    border-radius: 5px;
+}
+
+.car-info h2 {
+    font-size: 34px;
+    margin: 0 0 12px;
+    color: #facc15;
+}
+
+.car-info p {
+    margin: 8px 0;
+    font-size: 17px;
+}
+
+.swiper-pagination-bullet {
+    background: white !important;
+}
+
+.swiper-pagination-bullet-active {
+    background: #facc15 !important;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    color: #facc15 !important;
+}
+
+@media (max-width: 600px) {
+    .top h1 {
+        font-size: 25px;
+    }
+
+    .swiper {
+        height: 65vh;
+        min-height: 430px;
+    }
+
+    .car-info {
+        left: 5%;
+        right: 5%;
+        bottom: 13%;
+        padding: 15px;
+    }
+
+    .car-info h2 {
+        font-size: 25px;
+    }
+
+    .car-info p {
+        font-size: 14px;
+    }
+}

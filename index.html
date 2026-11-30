@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <div class="flex flex-col justify-center gap-2 items-center h-screen w-full">
+
+        <input class="input input-primary w-[30%]" id="username" type="text" placeholder="Username">
+
+        <div class="relative w-full flex justify-center">
+
+            <input class="input input-primary w-[30%]" id="password" type="password" placeholder="Password">
+
+            <img id="open" class="absolute w-12 right-[36%] top-1" src="open.png" alt="">
+
+            <img id="clouse" class="absolute w-12 right-[36%] top-1 hidden" src="clouse.png" alt="">
+
+        </div>
+
+        <button id="btn" class="btn btn-primary w-[30%]">
+            Kirish
+        </button>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>
